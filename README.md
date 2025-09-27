@@ -1,6 +1,6 @@
 Wan 2.5 AI - Video Generator with 1080p and Audio Integration
 
-http://wan-25.top/
+https://wan-25.top/
 
 [New🎉 Wan 2.5 is now available on wan-25.top!](https://wan-25.top/gen-video/wan2-5)
 
